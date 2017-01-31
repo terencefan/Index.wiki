@@ -60,7 +60,7 @@ Our survival, the survival of all the world's peoples depends on ability to co-e
 
 我们的生存，取决于这个世界上所有的人们和平合作的能力，虽然这个和平非常的脆弱。
 
-Although mankind will always look onward, yearning for more, searching for new boundaries only to break through them with the understanding that this world is one that which we all share.
+Although mankind will always look onward, yearning for more, searching for new boundaries only to break through them with the understanding that this world is one in which we all share.
 
 即使人类会一直向前，渴求更多，探寻新的边界只为突破他们自己思想的局限，这也是我们所有人共享的一个世界。
 
