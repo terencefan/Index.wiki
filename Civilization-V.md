@@ -32,4 +32,4 @@ Our survival, the survival of all the world's peoples depends on ability to co-e
 
 Although mankind will always look onward, yearning for more, searching for new boundaries only to break through them with the understanding that this world is one that which we all share.
 
-Comes the responsibility that the decisions you make today, will have a lasting impact on the generations of tomorrow.
+Comes the responsibility of knowing that the decisions you make today, will have a lasting impact on the generations of tomorrow.
