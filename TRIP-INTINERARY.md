@@ -2,9 +2,9 @@ TRIP INTINERARY
 
 1. 9/30/2018
 
-· Shanghai - San Francisco
+  · Shanghai - San Francisco
 
-Take off from Pudong International Airport. Arrive at San Francisco International Airport airport.
+  Take off from Pudong International Airport. Arrive at San Francisco International Airport airport.
 
 2. 10/1/2018 - 10/3/2018
 
