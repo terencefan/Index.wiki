@@ -33,3 +33,9 @@ TRIP INTINERARY
    · Los Angeles
 
    Visit Six Flags Magic Mountain, Universal Studios Hollywood, Griffith Observatory and California Science Center.
+
+7. 10/13/2018
+
+   · Los Angeles - Shanghai
+
+   Take off from Los Angeles International Airport. Arrive at Pudong International Airport.
